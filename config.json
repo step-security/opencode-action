@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "composite",
+  "upstream": {
+    "repository": "anomalyco/opencode",
+    "synced_tag": "v1.19.5",
+    "synced_commit": "810c0eba1a7348036f8bdf61e6632d0c36c6876c",
+    "archived": false
+  }
+}
