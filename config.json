@@ -5,8 +5,8 @@
   "action_type": "composite",
   "upstream": {
     "repository": "anomalyco/opencode",
-    "synced_tag": "v1.19.5",
-    "synced_commit": "810c0eba1a7348036f8bdf61e6632d0c36c6876c",
+    "synced_tag": "v2.6.4",
+    "synced_commit": "a448ad5c1c124f63b3395a2099a9f19269282247",
     "archived": false
   }
 }
