@@ -91,11 +91,9 @@ runs:
       id: version
       shell: bash
       run: |
-        VERSION=$(curl -sf https://api.github.com/repos/anomalyco/opencode/releases/latest | jq -r '.tag_name // empty')
-        if [ -z "$VERSION" ]; then
-          echo "::error::Failed to fetch opencode version from GitHub API"
-          exit 1
-        fi
+        # Pinned: upstream removed `opencode github run` after v1.19.6, so do not
+        # resolve the latest release.
+        VERSION="v1.19.6"
         echo "version=${VERSION}" >> $GITHUB_OUTPUT
 
     - name: Cache opencode
